@@ -16,7 +16,7 @@ Universal Windows Platform cung cấp một số tính năng đã được xây 
 
 * Chỉ có một cửa hàng ứng dụng cho mọi thiết bị Windows: sau khi đăng kí một tài khoản lập trình viên, bạn có thể đăng tải ứng dụng của bạn lên trên cửa hàng, và sẵn sàng chạy trên mọi thiết bị. Điều này rất dễ dàng trong việc đăng tải và quản lí tất cả các ứng dụng Windows của bạn ở một nơi nhất định.
 * Thiết kế tương thích với giao diện người dùng: khi bạn thiết kế ứng dụng UWP, nghĩa là bạn đang thiết kế với các ‘pixel hiệu quả’ (effective pixel), chứ không phải là các pixel vật lý. Điều này giúp trung hòa các control, phông chữ và các thành phần giao diện hiển thị trên màn hình.
-* Hợp nhất các đầu vào và các tương tác thông minh: các ứng dụng UWP sử dụng một hệ thống đầu vào thông minh, bạn có thể xoanh quanh một tương tác ví dụ như click mà không cần quan tâm tương tác này đến từ chuột, bút cảm ứng hay là cảm ứng. Ứng dụng UWP làm việc rất trên với đa thiết bị đầu vào như bàn phím, chuột, cảm ứng, bút, và các thiết bị Xbox.
+* Hợp nhất các đầu vào và các tương tác thông minh: các ứng dụng UWP sử dụng một hệ thống đầu vào thông minh, bạn có thể xoanh quanh một tương tác ví dụ như click mà không cần quan tâm tương tác này đến từ chuột, bút cảm ứng hay là cảm ứng. Ứng dụng UWP làm việc rất tốt trên với đa thiết bị đầu vào như bàn phím, chuột, cảm ứng, bút, và các thiết bị Xbox.
 * Với duy nhất một bộ công cụ phát triển phần mềm (Software Development Kit) cung cấp cho bạn những thư viện, tập hợp toàn bộ các API để xây dựng ứng dụng Windows đa nền tảng.
 * Ứng dụng UWP rất dễ dàng để đồng nhất với các dịch vụ đám mây như Azure Mobile Services(lưu trữ dữ liệu trên đám mây, gửi thông báo đến user, xác thực tài khoản), Azure Storage, Salesforce và Office 365.
 
