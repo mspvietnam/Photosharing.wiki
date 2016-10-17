@@ -28,4 +28,8 @@ Lợi ích Universal Windows Platform:
 * Giảm thời gian và chi phí: bạn không cần mất quá nhiều thời gian và chi phí để quản lí và sửa lỗi các phiên bản khác nhau của ứng dụng dựa trên thiết bị mà nó hoạt động thay vì đó bạn chỉ cần quản lí và sửa lỗi một ứng dụng chạy trên mọi thiết bị.
 * UWP là sự lựa chọn của khách hàng: tải một lần một ứng dụng chạy trên tất cả các thiết bị, đồng bộ dữ liệu….
 
-------------Updating-----------------
+**Vậy cần chuẩn bị gì đê lập trình ứng dụng đa nền tảng Universal Windows Platform?**
+* Máy tính phải cài hệ điều hành windows 10.
+* Cài Visual Studio 2015 (cài bộ công cụ phát triển phần mềm windows 10 sdk, tải Visual Studio 2015 tại [Visual Studio 2015](https://developer.microsoft.com/en-us/windows/downloads)).
+* Cài máy ảo windows 10 (có thể tại [Emulator](https://go.microsoft.com/fwlink/p/?LinkID=619310)).
+* Sau khi bạn hoàn thành ứng dụng bạn có thể đăng tải và quản lí trên Store thông qua [Windows Dev Center](https://developer.microsoft.com/fr-fr/windows).
