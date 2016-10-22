@@ -28,8 +28,39 @@ Lợi ích Universal Windows Platform:
 * Giảm thời gian và chi phí: bạn không cần mất quá nhiều thời gian và chi phí để quản lí và sửa lỗi các phiên bản khác nhau của ứng dụng dựa trên thiết bị mà nó hoạt động thay vì đó bạn chỉ cần quản lí và sửa lỗi một ứng dụng chạy trên mọi thiết bị.
 * UWP là sự lựa chọn của khách hàng: tải một lần một ứng dụng chạy trên tất cả các thiết bị, đồng bộ dữ liệu….
 
-**Vậy cần chuẩn bị gì để lập trình ứng dụng đa nền tảng Universal Windows Platform?**
+## **Vậy cần chuẩn bị gì để lập trình ứng dụng đa nền tảng Universal Windows Platform?**
 * Máy tính phải cài hệ điều hành windows 10.
 * Cài Visual Studio 2015 (cài bộ công cụ phát triển phần mềm windows 10 sdk, tải Visual Studio 2015 tại [Visual Studio 2015](https://developer.microsoft.com/en-us/windows/downloads)).
 * Cài máy ảo windows 10 (có thể tại [Emulator](https://go.microsoft.com/fwlink/p/?LinkID=619310)).
 * Sau khi bạn hoàn thành ứng dụng bạn có thể đăng tải và quản lí trên Store thông qua [Windows Dev Center](https://developer.microsoft.com/fr-fr/windows).
+
+## **Khởi tạo Project "Hello World"**
+**Bước 1:** Chọn File -> New -> Project.
+
+![b1](https://tuanhdmsp.files.wordpress.com/2016/10/8.png)
+
+**Bước 2:** Chọn nền tảng ngôn ngữ mà bạn muốn phát triển, ví dụ chọn Visual C# -> Blank App (Univesal Windows) sau đó đặt tên cho Project.
+
+![b2](https://tuanhdmsp.files.wordpress.com/2016/10/9.png?w=665&h=406)
+
+**Bước 3:** Sau khi khởi tạo xong project, chúng ta sẽ có một trang giao diện trống.
+
+![b3](https://tuanhdmsp.files.wordpress.com/2016/10/7.png?w=665&h=358)
+
+**Bước 4:** Ở phía bên trái là ToolBox, là nơi chứa các công cụ để kéo thả, giúp bạn Design nhanh hơn. Phía bên phải là nơi chứa Project source code, phần giữa là màn hình Design và code Design. Ở ví dụ này mình sẽ làm một App gồm hai thành phần: Button và TextBlock, khi bạn nhấn vào Button thì trên màn hình hiển thị "Microsoft Student Partners VietNam". Bạn kéo Button và TextBlock trong ToolBox vào màn hình Design.
+
+![b4](https://tuanhdmsp.files.wordpress.com/2016/10/10.png?w=665&h=358)
+
+**Bước 5:** Để chuyển sang màn hình code Design bạn click vào XAML
+
+![b5](https://tuanhdmsp.files.wordpress.com/2016/10/111.png?w=665&h=358)
+
+**Bước 6:** Để bắt sự kiện click vào Button, ở màn hình Design bạn nhấp đôi vào Button.
+
+![b6](https://tuanhdmsp.files.wordpress.com/2016/10/121.png?w=665&h=358)
+
+**Bước 7:** Như vậy là xong, bây giờ thử chạy ứng dụng thôi. 
+
+![b7](https://tuanhdmsp.files.wordpress.com/2016/10/13.png?w=665&h=518)
+
+Chúc các bạn thành công !!
