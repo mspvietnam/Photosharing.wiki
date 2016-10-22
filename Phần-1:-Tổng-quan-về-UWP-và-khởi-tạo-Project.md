@@ -47,7 +47,7 @@ Lợi ích Universal Windows Platform:
 
 ![b3](https://tuanhdmsp.files.wordpress.com/2016/10/7.png?w=665&h=358)
 
-**Bước 4:** Ở phía bên trái là ToolBox, là nơi chứa các công cụ để kéo thả, giúp bạn Design nhanh hơn. Phía bên phải là nơi chứa Project source code, phần giữa là màn hình Design và code Design. Ở ví dụ này mình sẽ làm một App gồm hai thành phần: Button và TextBlock, khi bạn nhấn vào Button thì trên màn hình hiển thị "Microsoft Student Partners VietNam". Bạn kéo Button và TextBlock trong ToolBox vào màn hình Design.
+**Bước 4:** Ở phía bên trái là ToolBox, là nơi chứa các công cụ để kéo thả, giúp bạn Design nhanh hơn. Phía bên phải là nơi chứa Project source code, phần giữa là màn hình Design và code Design. Ở ví dụ này mình sẽ làm một App gồm hai thành phần: Button và TextBlock, khi bạn nhấn vào Button thì trên màn hình hiển thị "Microsoft Student Partners". Bạn kéo Button và TextBlock trong ToolBox vào màn hình Design.
 
 ![b4](https://tuanhdmsp.files.wordpress.com/2016/10/10.png?w=665&h=358)
 
