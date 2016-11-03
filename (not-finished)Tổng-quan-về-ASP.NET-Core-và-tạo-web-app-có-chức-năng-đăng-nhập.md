@@ -30,23 +30,24 @@ Trước khi tạo project này, bạn cần có những công cụ sau:
 
          o Chọn **Tools > NuGet Package Manager > Package Manager Console**
          o Run: `PM> Install-Package Microsoft.AspNet.Identity.Core`
-Ngoài ra, việc cài đặt **Azure SDK for .NET** được khuyến khích cho việc deploy và host web app lên đám mây. Nếu không có một tài khoản Microsoft Imagine, bạn có thể sử dụng email học sinh để đăng ký một tài khoản miễn phí để sử dụng Azure. Tìm hiểu thêm tại [đây]
+Ngoài ra, việc cài đặt **Azure SDK for .NET** được khuyến khích cho việc deploy và host web app lên đám mây. Nếu không có một tài khoản Microsoft Imagine, bạn có thể sử dụng email học sinh để đăng ký một tài khoản miễn phí để sử dụng Azure. Tìm hiểu thêm tại [đây](https://azure.microsoft.com/en-us/pricing/member-offers/imagine/).
 
 ## 2. Tạo Project:
 
 ### a)	Tạo một project ASP.NET Core web app trong Visual Studio với Individual User Accounts:
-•	File -> New -> Project
+•	**File -> New -> Project**
 •	Trong các Visual C# web templates, chọn ASP.NET Core Web Application (.NET Core)
-•	Đặt tên cho project (ở đây mình đặt là photosharing), chọn nơi lưu trữ, chọn Create để khởi tạo.
-Project này sử dụng package Microsoft.AspNetCore.Identity.EntityFrameworkCore, cho phép ứng dụng các chức năng đăng nhập, authentication, authorization và schema đến database..
-•	Debug ứng dụng bằng IIS. (hình)
+•	Đặt tên cho project (ở đây mình đặt là photosharing), chọn nơi lưu trữ, chọn Create để khởi tạo, đặt Authentication thành **Individual User Accounts**.
+Project này sử dụng package` Microsoft.AspNetCore.Identity.EntityFrameworkCore`, cho phép ứng dụng các chức năng đăng nhập, authentication, authorization và schema đến database.
+•	Debug ứng dụng bằng **IIS**. (hình)
 
 ### b)	Phân tích cấu trúc project:
 Theo mặc định, trên thanh Navigation bar, project gồm trang **Home, About, Contact**, tình năng **Register** và **Log In**.
 
-- Trong Startup.cs class:
+- Trong **Startup.cs class**:
 * •	Các dịch vụ identity đã được khai báo vào trong phương thức `ConfigurationServices`, và thông qua _Dependency injection_ để các dịch vụ này có thể được sử dụng. 
 * •	`ApplicationDbContext` phải được đăng ký với service container trong `ConfigureServices`. `ApplicationDbContext` được cấu hình bằng việc gọi phương thức `AddDbContext<T>`.
+
 `public void ConfigureServices(IServiceCollection services)`
         `{`
             `// Add framework services.`
@@ -66,10 +67,10 @@ Theo mặc định, trên thanh Navigation bar, project gồm trang **Home, Abou
             `services.AddTransient<ISmsSender, AuthMessageSender>();`
         `}`
 
-Trong method_ Configure _thuộc _Startup_ class, `UseIdentity()` được gọi để “kích hoạt” Identity trong ứng dụng
+Trong phương thức `Configure` thuộc `Startup` class, `UseIdentity()` được gọi để “kích hoạt” Identity trong ứng dụng.
 
-public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerFactory loggerFactory)
-   `     {`
+`public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerFactory loggerFactory)`
+        `{`
             `loggerFactory.AddConsole(Configuration.GetSection("Logging"));`
             `loggerFactory.AddDebug();`
 
@@ -94,6 +95,7 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerF
 
 -	Trong **class AccountController**:
 •	Click vào **Register**, đăng ký tạo một tài khoản với email và mật khẩu hợp lệ. Khi một tài khoản mới được đăng ký, các đối tượng `UserManager` và `SignInManager` được đưa vào controller.
+
 `public class AccountController : Controller`
     `{`
         `private readonly UserManager<ApplicationUser> _userManager;`
@@ -115,9 +117,10 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerF
 -	Chức năng **Tạo tài khoản** và** Đăng nhập** được trong action Register:
 •	Hàm `CreateAsync` (thuộc đối tượng `UserManager`) được sử dụng để tạo một tài khoản mới
 •	Khi một tài khoản được tạo thành công, hàm `SignInAsync` (thuộc đối tượng `SignInManager `) tự động đăng nhập và lưu trữ một cookie với _claim_ của người dùng.
-[HttpPost]
-[AllowAnonymous]
-[ValidateAntiForgeryToken]
+
+`[HttpPost]`
+`[AllowAnonymous]`
+`[ValidateAntiForgeryToken]`
 
 `public async Task<IActionResult> Register(RegisterViewModel model, string returnUrl = null)`
 `{`
@@ -137,6 +140,7 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerF
 
 -	Chức năng Đăng xuất:
 Tương tự, khi click vào **Log Off**, phương thức `SignOutAsync()` thuộc `LogOff `action xóa những claim đang được lưu trữ trong cookie, đăng xuất tài khoản và direct về trang chủ.
+
 `// POST: /Account/LogOff`
         `[HttpPost]`
         `[ValidateAntiForgeryToken]`
